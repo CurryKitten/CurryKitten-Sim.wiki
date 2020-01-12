@@ -4,4 +4,4 @@ WARNING: Removing, or changing the incorrect parts of the Windows registry can r
 
 In the registry, if you navigate to HKEY_CURRENT_USER\Software\CurryKitten\Quad Sim you will see all the saved settings in there - both for the game (calibration data, joystick mapping, modes, rates etc) and the resolution/quality settings that the game runs at.
 
-If you delete the CurryKitten folder (and anything else under there) while the game isn't running, the next start up will give default values for everything and a clean start.  As of 0.4a there's bug I noticed which will set the mode to 0, if you click on the mode button to set your actual mode before going on.
+If you delete the HKEY_CURRENT_USER\Software\CurryKitten folder in the registry (and anything else under there) while the game isn't running, the next start up will give default values for everything and a clean start.  As of 0.4a there's bug I noticed which will set the mode to 0, if you click on the mode button to set your actual mode before going on.
