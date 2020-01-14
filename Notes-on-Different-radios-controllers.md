@@ -14,6 +14,8 @@ So make sure that your main stick axis are within channels 1-8.  The "buttons" (
 
 There seems to be a great deal of variants of this type of device.  They were mostly sold as a way of connecting up to commercially available flight sims which often bypassed the proprietory dongle that came with the software.  You'll see them as 9-in-1, 12-in-1, 22-in-1.  Some of which have a switch to support different software and some which use additional software to do the change.
 
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/Dongle.jpg]]
+
 For use in this Sim, use the G5 (or above) setting which is then picked up as a joystick.  For some reason the dongles tend to use channels 1, 2, 3 and 6.  I've no idea what they've got against the numbers 4 and 5, so if you find that only 3 of your channels seem to work, thats why.  These will need to be remapped*
 
 * On the release 4.0a code I found that the dongles were creating "phantom" button presses which could jump in and get picked up during the remap before sticks could be moved.  This is fixed in 0.41a
