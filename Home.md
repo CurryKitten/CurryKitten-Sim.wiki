@@ -15,6 +15,9 @@ When you launch the Sim, you'll see a dialog box
 
 You can select your desired resolution, the graphics quality and whether to run in full-screen or not.  For the best experience, you'll want the sim to run at the best frame rate possible.  If the sim isn't running fast enough, try reducing the graphical quality and/or the resolution until you are running smoothly.
 
+# Issues on MacOS Catalina
+Apple seems to be attempting to turn a desktop PC into an iPhone with Catalina and actively stops any app dead that it doesn't come from it's own app store.  To run on Catalina there are a few hoops to jump through, but can be sorted out quite quickly.  Doru Muntean kindly made a video for me that shows the process, you can view it here https://www.youtube.com/watch?v=GvFqKVIsHO4
+
 # The Main game display
 
 The game starts with your quad on a landing map, ready to fly.  There are just a few details to note - in the upper right corner you'll see the settings for your RC Rate, RC Expo, SuperRate and Camera angle.  The rates are based around how a Betaflight based flight controller would interpret them.  If you don't know what these are, then don't worry for now - I will (eventually) be including some suitable rates for beginners.
