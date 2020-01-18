@@ -3,7 +3,7 @@
 # What is this ?
 The CurryKitten Sim is a game/simulation for flying FPV racing-style quadcopters.  It's completely free and is designed to run on lower spec machines so everybody gets to try out FPV flying.
 
-This Sim runs on Windows, MacOS & Linux.  Windows and Mac are 64-bit only, there are 32 & 64 bit versions for Linux
+This Sim runs on Windows, MacOS & Linux.  Mac is 64-bit only. There are 32 & 64 bit versions for Windows and Linux
 
 # What's FPV ?
 FPV is First Person View. In real life, this involves wearing a pair of video goggles which shows live video from the camera on your quadcopter.  In the simulator, your monitor becomes your goggles, and your joystick (or RC radio) your transmitter.
