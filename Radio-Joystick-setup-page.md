@@ -6,7 +6,7 @@ The Radio / Joystick setup page is where you can setup your radio, or joystick, 
 This is the best way of connecting to the sim.  An RC radio offers a far better flying experience than a traditional joypad due to the length and travel of the sticks.
 
 ## - Connect Directly with a USB cable
-Many of the newer RC radios have a USB connection that can work both as a way of access your radios internal memory (or memory card) or allowing the radio to act as a USB joystick.  Popular radios that have this capability include the FrSky Taranis range and the Jumper series.  For additional notes on connecting specific radios, see [[this page|Notes on connecting specific radioss]]
+Many of the newer RC radios have a USB connection that can work both as a way of access your radios internal memory (or memory card) or allowing the radio to act as a USB joystick.  Popular radios that have this capability include the FrSky Taranis range and the Jumper series.  For additional notes on connecting specific radios, see [[this page|Notes on connecting specific radios]]
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/taranis.jpg]]
 
 ## - Connecting via a trainer port to a "USB Dongle"
