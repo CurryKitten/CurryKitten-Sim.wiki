@@ -26,11 +26,12 @@ You should set up a model that uses the USBHID protocol.  Oliver kindly made thi
 If you've been flying for a while, odds on you'll have a flight controller or two laying around - in which case it's a great choice for a way of connecting up to the sim.  There are a few pre-requisites: The flight controller much be based on an F4 chip (or later), it must be running at least Betaflight 3.4, and you'll need to have a receiver connected to your flight controller so your radio will connect.  It's obviously more desirable to use a flight controller that will also power your receiver when it's plugged in via USB.
 
 To setup a flight controller as a joystick, firstly make sure your radio is bound to the receiver, and in Betaflight you radio responds correctly via the Receiver tab.  Once you are happy with this go to the CLI and type:
-
-`set usb_hid_cdc = on  
-save`
-
+~~~~~~~~~~~~~~
+set usb_hid_cdc = on  
+save
+~~~~~~~~~~~~~~
 Should you want to use the flight controller in an actual quad again, then you can set it back to it's normal mode from the cli with the commands
-
-`set usb_hid_cdc = off  
-save`
+~~~~~~~~~~~~~~
+set usb_hid_cdc = off  
+save
+~~~~~~~~~~~~~~
