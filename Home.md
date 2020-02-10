@@ -38,7 +38,7 @@ If you press 'D' on this main screen, you'll see a few more settings that appear
 These are not values that you would have to alter very often - especially in the case of gravity, but it is available to set should the quad feel too heavy, or floaty.  In 0.43a the quad physics and flight model was changed, and the throttle multiplier "rebased" so that the default 1.0 value feels like you have a powerful quad.  Beginners might want to lower this value a bit to give a more gentle throttle response.
 
 # The Scenarios Page
-You access the Scenarios page by pressing the SPACE key from the main screen, the single scenario that has been implemented so far are cars to chase.  Find details about this here.
+You access the Scenarios page by pressing the SPACE key from the main screen, the single scenario that has been implemented so far are cars to chase.  Find details about this page by [[Clicking here|Scenarios Selection Page]]
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Scenario%20selection.jpg]]
 
 # The Pause Menu
