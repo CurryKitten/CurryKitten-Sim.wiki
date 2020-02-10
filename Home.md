@@ -49,10 +49,10 @@ You can pause the game at any point by hitting the Escape key.  From here, use t
 
 You can find more details about each of these options by looking at the page for each of the screens
 
-[[Radio / Joystick Setup|Radio Joystick setup page]]
-[[System Config & Setup|System Config and Setup Page]]
-[[Keys & Instructions|Keys and Instructions page]]
-[[About & Support|About and Support page]]
+### [[Radio / Joystick Setup|Radio Joystick setup page]]
+### [[System Config & Setup|System Config and Setup Page]]
+### [[Keys & Instructions|Keys and Instructions page]]
+### [[About & Support|About and Support page]]
  
 
 
