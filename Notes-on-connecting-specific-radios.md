@@ -27,10 +27,10 @@ If you've been flying for a while, odds on you'll have a flight controller or tw
 
 To setup a flight controller as a joystick, firstly make sure your radio is bound to the receiver, and in Betaflight you radio responds correctly via the Receiver tab.  Once you are happy with this go to the CLI and type:
 
-`set usb_hid_cdc = on
+`set usb_hid_cdc = on  
 save`
 
 Should you want to use the flight controller in an actual quad again, then you can set it back to it's normal mode from the cli with the commands
 
-`set usb_hid_cdc = off
+`set usb_hid_cdc = off  
 save`
