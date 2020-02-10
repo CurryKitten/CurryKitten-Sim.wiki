@@ -35,3 +35,11 @@ Should you want to use the flight controller in an actual quad again, then you c
 set usb_hid_cdc = off  
 save
 ~~~~~~~~~~~~~~
+
+# Deviation based radio
+Thanks to Peter Allen who was having an issue getting things working on his Devo 7E.  He solved the problem and was able to share this information about what the fix entailed.  This may have since been resolved by the new calibration method available in 0.43a, but it's a useful reference.
+
+DeviationTX based controller should work fine. One potential issue if yours is not working in the remap is to check that the scale of each axis is less than 112.
+The USB driver seems to have a hard-coded scale of 112, and if you exceed this it confuses QuadSim.
+To check, go to Model menu=>Mixer=>Ch1 Complex (or simple) and scroll down to you get to Scale, and set it to between 100 and 111.
+Repeat for all your other channels
