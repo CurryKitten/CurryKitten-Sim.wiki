@@ -10,10 +10,10 @@ A list of possible resolutions is worked out and presented as a drop-down list b
 ## - Run in Fullscreen
 Use this to toggle between a windowed display and fullscreen.  Fullscreen will give you the best experience, but if you need to attend to something else on your desktop, or you are streaming the game, then it's always handy to drop it down to a window temporarily.
 
-## Restore Default Settings
+## - Restore Default Settings
 This will restore the Sim to it's default settings, and also remove any saved data that the Sim has written.  This option was specifically included as in Windows, the registry is used to hold saved data, and is a pain for users to remove if they need to.  Sometimes when upgrading to a new version of the sim, it's worth using this option to remove older settings that have changed, or are no longer used.  If you click on the option, you'll be given a warning and asked to confirm your choice.
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Defaults%20warning.jpg]]
 As you also remove remapping, calibration and joystick preferences when restoring to the defaults.
 
-## Hide props from view
+## - Hide props from view
 This was originally included as a means of debugging an issue, but as some people don't like the props in view I've kept the option available.  It's here as a system setting because we're making the props invisible, which isn't really a characteristic of the quad itself.
