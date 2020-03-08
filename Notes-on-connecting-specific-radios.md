@@ -1,5 +1,10 @@
 Some radios and controllers have some odd and unexpected settings once you look under the hood.  As I learn more about what controllers are acting odd for people I will add them here.  If you have something weird happen, but solve it, please let me know what your problem was and how you fixed it.
 
+# Windows version of the sim reports "No Joystick detected"
+It's only been seen so far when connecting up the TBS Tango 2 radio, where the radio didn't seem to be detected.  If this happens to you, in the windows search bar, type "setup usb game controllers" and run the control panel option that is found.  in your game controllers window, you should see the radio appear.  By simply going through this step, the joystick is now recognised by the sim, and will be from here on in.
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/setup-usb-windows.jpg]]
+
 # The Window USB Driver problem affecting FrSky and Jumper Radios
 Windows sneaked out a libusb driver update that quietly broke the gamepad functionality of FrSky and Jumper radios.  So if you've got absolutely no response at all (especially if you used to) check out this video from the folks over at Velocidrone who describe the fix in nice detail https://www.youtube.com/watch?v=SDnRSL3rDwM
 
@@ -21,6 +26,9 @@ For use in this Sim, try using the G5 (or above), or XTR/G2/FMS settings (in som
 
 # Jumper T8SG
 You should set up a model that uses the USBHID protocol.  Oliver kindly made this video describing how you should set up your radio https://www.youtube.com/watch?v=sSoX4hyvnXA (he didn't know at the time that you could reverse the channels on via the Radio Calibration screen on the sim - but doing it in either the Sim or the radio will work the same)
+
+# Team Blacksheep Tango 2
+The TBS Tango 2 is a radio that has need to have the "Setup USB game controllers" control panel option run on Windows.  See the section "Windows version of the sim reports "No Joystick detected" above.
 
 # Using a flight controller as a Joystick
 If you've been flying for a while, odds on you'll have a flight controller or two laying around - in which case it's a great choice for a way of connecting up to the sim.  There are a few pre-requisites: The flight controller much be based on an F4 chip (or later), it must be running at least Betaflight 3.4, and you'll need to have a receiver connected to your flight controller so your radio will connect.  It's obviously more desirable to use a flight controller that will also power your receiver when it's plugged in via USB.
