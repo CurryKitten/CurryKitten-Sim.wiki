@@ -48,7 +48,7 @@ If you want to see what your sticks are doing on-screen.  Particularly useful if
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Stick-overlay.jpg]]
 
-# Line of Slight flying
+# Line of Sight flying
 You can toggle between FPV and LOS flying by pressing the L key.  LOS mode will place you virtual self just behind the landing mat the quad will normally take off from.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Los-landing.jpg]]
