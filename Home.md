@@ -43,6 +43,11 @@ These are not values that you would have to alter very often - especially in the
 
 Finally, in the top middle, the current mode is shown, you can toggle this between Acro (the default) and Angle mode by pressing the M key.  Angle mode has been implemented for beginners to try out LOS flying easier.  It will only allow the quad to pitch or roll to a maximum of 20 degrees, and self-level if the sticks are released.  It's not recommended for FPV flying, instead use the beginner & low power presets.
 
+# Stick overlays - showing your inputs
+If you want to see what your sticks are doing on-screen.  Particularly useful if you want to make a tutorial video where you show what to do with the sticks, use the D key to toggle the stick overlay on/off.
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Stick-overlay.jpg]]
+
 # Line of Slight flying
 You can toggle between FPV and LOS flying by pressing the L key.  LOS mode will place you virtual self just behind the landing mat the quad will normally take off from.
 
