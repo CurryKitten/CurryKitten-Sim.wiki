@@ -1,4 +1,4 @@
-# Welcome to the CurryKitten FPV Quad Sim wiki updated for 0.44a release
+# Welcome to the CurryKitten FPV Quad Sim wiki updated for 0.54a release
 
 # What is this ?
 The CurryKitten Sim is a game/simulation for flying FPV racing-style quadcopters.  It's completely free and is designed to run well on as many systems as possible, including lower spec machines - so everybody gets to try out FPV flying.
@@ -33,13 +33,13 @@ If you hit RETURN you'll see more details about how the quad is setup to fly.  T
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-rates-screen.jpg]]
 
-In the upper right corner you'll see the settings for your RC Rate, RC Expo, SuperRate and Camera angle. 
+In the upper right corner, you'll see the settings for your RC Rate, RC Expo, SuperRate and Camera angle. 
 The RC Rate, RC Expo and Superrate values are based around how a Betaflight based flight controller would interpret them.  If you don't know what these are, then don't worry for now.  If you look at the [[Flight Assist Menu|Flight Assist Menu]] you will be able to select suitable rates and power depending on your experience level.  You can always tune these values manually though,   See the [[Keys and Instructions|Keys and Instructions page]] for the key commands on how to change these
 
 The camera angle is an important setting when flying an FPV quad.  In order to fly forwards, a quad also tilts forward which will result in the camera pointing more towards the ground, so pilots tend to tilt their cameras up (generally between 20 and 40 degrees -depending on the type of flying they are doing)  If you are flying for the first time, then build up gently.  Start out between 0 and 10 degrees until you get the hang of flying.
 
-In the top left corner of the screen you can see the the gravity and throttle multiplier values.
-These are not values that you would have to alter very often - especially in the case of gravity, but it is available to set should the quad feel too heavy, or floaty.  In 0.43a the quad physics and flight model was changed, and the throttle multiplier "rebased" so that the default 1.0 value feels like you have a powerful quad.  In the above picture, the quad has the "low power" preset applied (suitable for a beginner) which at 0.30 will hover at just below 50% throttle.  In 0.44a the gravity default was set to 1.00 (previously 1.55) after observing the quad behaviour in LOS mode.
+In the top left corner of the screen, you can see the gravity and throttle multiplier values.
+These are not values that you would have to alter very often - especially in the case of gravity, but it is available to set should the quad feel too heavy, or floaty.  In 0.43a the quad physics and flight model was changed, and the throttle multiplier "rebased" so that the default 1.0 value feels like you have a powerful quad.  In the above picture, the quad has the "low power" preset applied (suitable for a beginner) which at 0.30 will hover at just below 50% throttle.  In 0.44a the gravity default was set to 1.00 (previously 1.55) after observing the quad behavior in LOS mode.  In 0.45a this was found to be incorrect, and it's since been corrected - since 0.45a the gravity of the quad works independently to everything else, so users should feel free to change the gravity to their liking and nothing else will be adversely affected. 
 
 Finally, in the top middle, the current mode is shown, you can toggle this between Acro (the default) and Angle mode by pressing the M key.  Angle mode has been implemented for beginners to try out LOS flying easier.  It will only allow the quad to pitch or roll to a maximum of 20 degrees, and self-level if the sticks are released.  It's not recommended for FPV flying, instead use the beginner & low power presets.
 
@@ -72,9 +72,9 @@ You access the flight assist page by pressed A on the main screen which will bri
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Flight%20Assist.jpg]]
 
 # The Scenarios Page
-You access the Scenarios page by pressing the SPACE key from the main screen, the single scenario that has been implemented so far are cars to chase.  Find details about this page by [[Clicking here|Scenarios Selection Page]]
+You access the Scenarios page by pressing the SPACE key from the main screen, the two scenarios that have been implemented so far are cars, or a plane to chase.  Find details about this page by [[Clicking here|Scenarios Selection Page]]
 
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Scenario%20selection.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/045-Sceanriespage.jpg]]
 
 # The Pause Menu
 
