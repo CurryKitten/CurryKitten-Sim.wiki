@@ -1,6 +1,6 @@
 The Scenario selection page has been developed as a way to initiate different scenarios to fly in.  Currently, this allow the user to put some AI controlled cars, or an AI controlled plane within the game.  More scenarios will be coming in future updates !
 
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Scenario%20selection.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/045-Sceanriespage.jpg]]
 
 This page will show your current scenario - which by default is cars in  "None/Funfly" there are no cars in this mode, and is designed for you to just fly about.  If you want cars on the map to chase select one of the 3 circuits - essentially arranged into small/medium/large tracks that the cars will drive around.
 
