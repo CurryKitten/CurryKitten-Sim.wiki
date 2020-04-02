@@ -1,5 +1,5 @@
 The System Config and Setup page is where most of the non-flying options of the Sim are changed.  A specific change was made to remove the previous splash screen from earlier versions of the sim where you could select your graphics level, resolution and whether to run in a window or not.  Any option you choose from this page will be saved for subsequent sessions.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-System%20setup%20menu.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/045-setup-config.jpg]]
 
 ## - Graphics Level
 Whilst the Sim has been designed to run on lower-spec machines, you might find that dropping the graphics level is a way of making things run even smoother - although it's also very dependant on the resolution used as well.
@@ -17,3 +17,6 @@ As you also remove remapping, calibration and joystick preferences when restorin
 
 ## - Hide props from view
 This was originally included as a means of debugging an issue, but as some people don't like the props in view I've kept the option available.  It's here as a system setting because we're making the props invisible, which isn't really a characteristic of the quad itself.
+
+## - Volume Level
+As well as being able to turn the sound of the quad on and off, the volume level allows you to alter the volume level in comparison to the rest of your system.  So if you want to listen to music on your PC and just want to hear a little bit of drone noise, you can adjust the level accordingly here.
