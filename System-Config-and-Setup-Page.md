@@ -1,5 +1,5 @@
 The System Config and Setup page is where most of the non-flying options of the Sim are changed.  A specific change was made to remove the previous splash screen from earlier versions of the sim where you could select your graphics level, resolution and whether to run in a window or not.  Any option you choose from this page will be saved for subsequent sessions.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/045-setup-config.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/0.46b-system%20menu.jpg]]
 
 ## - Graphics Level
 Whilst the Sim has been designed to run on lower-spec machines, you might find that dropping the graphics level is a way of making things run even smoother - although it's also very dependant on the resolution used as well.
@@ -20,3 +20,9 @@ This was originally included as a means of debugging an issue, but as some peopl
 
 ## - Volume Level
 As well as being able to turn the sound of the quad on and off, the volume level allows you to alter the volume level in comparison to the rest of your system.  So if you want to listen to music on your PC and just want to hear a little bit of drone noise, you can adjust the level accordingly here.
+
+## - Play Music in Menus
+By default when you navigate around the game menus, the theme music will play.  If you want to turn it off, then untick the box.
+
+## - Start Sim In-Game
+By default, the game starts in the main menu (the Pause menu) if you want to bypass the menu and start the game directly in the FPV view, then tick this box.
