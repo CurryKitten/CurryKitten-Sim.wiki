@@ -5,8 +5,8 @@ It's only been seen so far when connecting up the TBS Tango 2 radio, where the r
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/setup-usb-windows.jpg]]
 
-# The Window USB Driver problem affecting FrSky and Jumper Radios
-Windows sneaked out a libusb driver update that quietly broke the gamepad functionality of FrSky and Jumper radios.  So if you've got absolutely no response at all (especially if you used to) check out this video from the folks over at Velocidrone who describe the fix in nice detail https://www.youtube.com/watch?v=SDnRSL3rDwM
+# Windows does see the radio as a joystick (USB Driver was automatically updated to use "Better_USB_HS")
+Windows sneaked out a libusb driver update that quietly broke the joystick functionality of FrSky and Jumper radios.  So if you've got absolutely no response at all (especially if you used to) check out this excellent video from Painless360 who shows exactly what the issue looks like, and how to resolve it https://www.youtube.com/watch?v=IN0Jbih797Y
 
 # FrSky Taranis
 Generally speaking, the Taranis series of radios should just plug in via USB and work.  There are a few interesting caveats that I noticed that should be taken into account.
