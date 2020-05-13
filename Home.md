@@ -94,7 +94,7 @@ You can find more details about each of these options by looking at the page for
 ### [[System Config & Setup|System Config and Setup Page]]
 ### [[Keys & Instructions|Keys and Instructions page]]
 ### [[About & Support|About and Support page]]
-### [[Online Play|Online Play page]]
+### [[Online Play|Play Online page]]
  
 
 
