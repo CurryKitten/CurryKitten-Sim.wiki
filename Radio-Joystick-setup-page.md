@@ -19,6 +19,14 @@ If you have a flight controller on Betaflight 3.4 or above which has at least an
 # Setting up your Radio ready to use in the sim
 Once you have your radio connected to your computer, using whatever means you have available, the name of it should appear under the "Radio/Joystick" title.  Depending on the type of radio, and the connection method you are using, it won't always be obvious.  For example, whilst a FrSky Taranis Joystick will appear as "FrSky Taranis Joystick", USB dongles appear as all manner of titles such as "Saili Simulator", "PPM" and simply "Unknown".  Whilst an F4 flight controller may appear as "STM32 Virtual Comport in FS mode".  If your joystick doesn't appear, but you also see the text "(Alternate Joystick detected)" under the joystick name, then it may indicate that your joystick isn't seen as the primary joystick on your system.  in which case read down further on this page to "Multiple joysticks".
 
+## - Creating and setting up a model on your radio
+Depending on the type of radio you are using, you should create a model in the normal way, but you should turn off any internal or external RF module if possible.  In OpenTX firmware this would look similar to the following picture.
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-modulesetup.jpg]]
+
+Your mixes should be setup as normal, we will use channels 1-4 for basic control inputs and two additional channels assigned to switches if you want to be able to assign the Flip and Reset commands to a switch.  2 position switches are recommended for this, and momentary switches work best.
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-mixscreen.jpg]]
+It's important to make sure you don't have any trim applied, dual rates, or expo as this can all be setup in the sim.
+
 ## - Checking that the sticks respond
 The virtual radio displayed on the screen will show your stick movements.  In many radios this will work straight away, but on others you may find that your physical stick movements to not correspond to the virtual sticks, or that some controls don't respond at all.  This is a simple case of radios using  slightly different ways of talking to a host computer.  If all of your control respond correctly, then you are set - no need to do anything else.  If this doesn't happen, you need to do "Calibrate Sticks" but first check that the Mode you fly in is set correctly.
 
