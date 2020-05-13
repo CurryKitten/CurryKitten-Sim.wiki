@@ -7,4 +7,6 @@ And, in terms of supporting the sim/begging for money, as the page mentions you 
 
 Since 0.46b, there's also a credits link available so I can acknowledge some of the kind contributions from other users.
 
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/0.46b-credits.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-credits.jpg]]
+
+Clicking on any of the URLs listed will open an external browser on that page.
