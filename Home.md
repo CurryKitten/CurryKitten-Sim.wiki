@@ -1,4 +1,4 @@
-# Welcome to the CurryKitten FPV Sim wiki updated for 0.46b release
+# Welcome to the CurryKitten FPV Sim wiki updated for 0.47b release
 
 # What is this ?
 The CurryKitten FPV Sim is a game/simulation for flying FPV racing-style quadcopters (and eventually planes).  It's completely free and is designed to run well on as many systems as possible, including lower spec machines - so everybody gets to try out FPV flying.
@@ -27,18 +27,18 @@ The distribution consists of a zip file containing a directory and an executable
 
 After a brief opening sequence, the game, by default starts in the main (Pause) menu.  From here you can setup your radio or change the configuration of the sim, but if you are ready to fly - just hit escape, and click on "Resume Sim" 
 
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/0.46b-pause%20menu.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-pausemenu.jpg]]
 
-We're now in the main sim screen,  there aren't many deatils to see.   You'll just see the version of the sim in the top left corner.
+We're now in the main sim screen,  there aren't many details to see.   You'll just see the version of the sim in the top left corner.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Start-screen.jpg]]
 
-If you hit RETURN you'll see more details about how the quad is setup to fly.  By default, the quad is setup to make things easier for beginners.  It's controls are set to be quite docile, and it's power rating is setup to approximate using a 3S lipo battery.  There are a few details to note about this values.
+If you hit RETURN you'll see more details about how the quad is setup to fly.  By default, the quad is setup to make things easier for beginners.  Its controls are set to be quite docile, and its power rating is setup to approximate using a 3S lipo battery.  There are a few details to note about these values.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-rates-screen.jpg]]
 
-In the upper right corner, you'll see the settings for your RC Rate, RC Expo, SuperRate and Camera angle. 
-The RC Rate, RC Expo and Superrate values are based around how a Betaflight based flight controller would interpret them.  If you don't know what these are, then don't worry for now.  If you look at the [[Flight Assist Menu|Flight Assist Menu]] you will be able to select suitable rates and power depending on your experience level.  You can always tune these values manually though,   See the [[Keys and Instructions|Keys and Instructions page]] for the key commands on how to change these
+In the upper right corner, you'll see the settings for your RC Rate, RC Expo, SuperRate, and Camera angle. 
+The RC Rate, RC Expo, and SuperRate values are based around how a Betaflight based flight controller would interpret them.  If you don't know what these are, then don't worry for now.  If you look at the [[Flight Assist Menu|Flight Assist Menu]] you will be able to select suitable rates and power depending on your experience level.  You can always tune these values manually though,   See the [[Keys and Instructions|Keys and Instructions page]] for the key commands on how to change these
 
 The camera angle is an important setting when flying an FPV quad.  In order to fly forwards, a quad also tilts forward which will result in the camera pointing more towards the ground, so pilots tend to tilt their cameras up (generally between 20 and 40 degrees -depending on the type of flying they are doing)  If you are flying for the first time, then build up gently.  Start out between 0 and 10 degrees until you get the hang of flying.
 
@@ -86,7 +86,7 @@ You access the Scenarios page by pressing the SPACE key from the main screen, th
 
 You can pause the game at any point by hitting the Escape key.  From here, use the mouse to select one of the options - including quitting out of the game.  You can also resume the game by hitting Escape from this menu
 
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Pause%20menu.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-pausemenu.jpg]]
 
 You can find more details about each of these options by looking at the page for each of the screens
 
@@ -94,6 +94,7 @@ You can find more details about each of these options by looking at the page for
 ### [[System Config & Setup|System Config and Setup Page]]
 ### [[Keys & Instructions|Keys and Instructions page]]
 ### [[About & Support|About and Support page]]
+### [[Online Play|Online Play page]]
  
 
 
