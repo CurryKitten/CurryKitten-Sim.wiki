@@ -72,7 +72,7 @@ I felt that the sprung throttle was the biggest issue when using a gamepad, so I
 
 Using the stick type of radio will treat your joypad as a traditional radio.  While you are welcome to try this out, I've found that using the stick type of "Gamepad" much easier.   If you fly using the mode Gamepad, then this will treat the centre of the throttle stick as the zero point (or no throttle), so if you relax your stick then you'll always be coming off the throttle.  In my testing it felt easier to push the stick up when you wanted more power than it was to have to pull it below the sprung centre when you wanted to descend.
 
-Because the sticks on a gamepad are shorter, it's also very useful reduce their sensitivity.  In a future update, some pre-configured rates will be selectable to help, but at this point (0.43 Alpha build)  in the main screen start off by setting SuperRate to 0.3, RC Expo to 0.4 and RC Rate to 0.5
+Because the sticks on a gamepad are shorter, it's also very useful reduce their sensitivity.  We start the Sim, by default on a low rate which will help the first timer, but it's also recommended to visit the Flight Assist menu to select the Gamepad version of this beginner rate as well.
 
 Whilst gamepads are supported, and due to their popularity are well known to the game engine, it doesn't mean that the stick mapping is likely to be correct, although there is often no need to calibrate.  If your physical sticks don't match the on-screen movement of the virtual sticks, then follow the instructions for "Remap controls" and possible the "reversing controls" in the "Setting up your radio" section 
  
