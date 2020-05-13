@@ -24,7 +24,7 @@ From here you can join the room, or create your own.  If you click on Join Room 
 
 As a participant of the room, but not the room owner, you'll won't be able to start the game yourself, but instead have to wait for the room owner to do so.  If you want to be the room owner, simply create your own room.  You can enter a room name, use the drop down to select 2, 3, o4 4 players and click on Create Room.  If you want to be really lazy, you can ignore the room name completely and we'll make up a random name for you.  As the owner of the room you decide when you start the game.
 
-https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-roomowner.jpg
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-roomowner.jpg]]
 
 When you join the game online, depending on your player number, you will be allocated one of 4 colours and corresponding landing pad - this is to help distinguish who is who (and stop you all spawning on top of one another on a single landing pad)
 
