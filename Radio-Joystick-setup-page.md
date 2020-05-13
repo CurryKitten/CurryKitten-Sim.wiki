@@ -50,6 +50,14 @@ Once again, radios are odd things, and the mapping of the stick inputs and the d
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-reverse%20axis.jpg]]
 Just click on the text of the input you want to reverse.  In the above screen, we've reversed the throttle control by clicking on "Throttle".  This now shows as "Throttle (R)" where the "(R)" indicates it's reversed.  To un-reverse the Throttle input, we can just click on it again.
 
+## - Deadzone adjustment
+New to 0.47b is the ability to adjust the DeadZone of your controller
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-deadzone.jpg]]
+
+The DeadZone is the percentage amount of movement from the stick centre that is treated as zero movement, or still centred.  It's pretty important in the case of gamepads like Xbox and Playstation as the sticks on these controllers are pretty loose and there's a lot of play in them.  A proper RC radio is much more accurate thought and the default DeadZone of 10% is often too much for them.  A lower DeadZone will make your sticks feel more responsive.
+
+The way to work out if your DeadZone is low enough is to put it to zero and start flying.  Put the quad in forward flight with the throttle on a let go of the sticks.  The quad shouldn't drift to one side or another.  If it does, try raising the DeadZone a few % and try again.
+
 ## - Debugging with the "Show Radio Debug" option
 If something isn't working as it should do, the "Show Radio Debug" option is there to help you visualise exactly what all your sticks, switches, and other RC channels are doing... or at least appear to be from the point of view of the sim.  If you click on it, you'll see the following screen -
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/0.46b-radiodebug.jpg]]
