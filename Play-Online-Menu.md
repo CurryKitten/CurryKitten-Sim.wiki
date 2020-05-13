@@ -48,6 +48,10 @@ Even with the trails on and making the quads look bigger, it's still a very larg
 
 The radar screen shows the map of the play area with coloured circles overlayed to represent each of the players in the game.  It also shows who these players are above the radar.
 
+Right now, without the scenarios menu, you can't spawn cars or planes to chase, but aside from chasing each other around, the ball is a networked object and with a bunch of friends can present hours of entertainment just knocking it around.  In future updates, actual games involving the ball will be available.
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-football.jpg]]
+
 All good things come to an end, so if you want to leave the game hit ESCAPE and you'll get a choice pop up asking if you really mean it.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-leaveonline.jpg]]
