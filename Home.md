@@ -1,4 +1,4 @@
-# Welcome to the CurryKitten FPV Sim wiki updated for 0.47b release
+# Welcome to the CurryKitten FPV Sim wiki updated for 0.48b release
 
 # What is this ?
 The CurryKitten FPV Sim is a game/simulation for flying FPV racing-style quadcopters (and eventually planes).  It's completely free and is designed to run well on as many systems as possible, including lower spec machines - so everybody gets to try out FPV flying.
@@ -42,12 +42,21 @@ The RC Rate, RC Expo, and SuperRate values are based around how a Betaflight bas
 
 The camera angle is an important setting when flying an FPV quad.  In order to fly forwards, a quad also tilts forward which will result in the camera pointing more towards the ground, so pilots tend to tilt their cameras up (generally between 20 and 40 degrees -depending on the type of flying they are doing)  If you are flying for the first time, then build up gently.  Start out between 0 and 10 degrees until you get the hang of flying.
 
+Going hand in hand with the camera angle is the camera field of view (FOV) it's basically how wide or narrow your camera lens is.  The Sim models (since 0.48b) the most popular FPV lens types and you can press V to cycle through them.  They are: 2.8mm, 2.1mm, 1.8mm & 1.66mm
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/048-fov.jpg]]
+
 In the top left corner of the screen, you can see the gravity and throttle multiplier values.
 These are not values that you would have to alter very often - especially in the case of gravity, but it is available to set should the quad feel too heavy, or floaty.   In the above picture, the quad has the "low power" preset applied (suitable for a beginner) which at 0.30 will hover at just below 50% throttle.  The gravity has gone through many changes over the versions - one issue that in FPV it felt like things were too floaty, and in LOS that same gravity felt too heavy.  The solution in 0.46b was to separate out LOS and FPV gravity.  FPV gravity now defaults to 2.0 - users are encouraged to experiment to find what feels right to them (if they already fly in real life)  New pilots can be confident that 2.0 in the sim feels accurate.  In the meantime, flying LOS sets gravity to 1.0 and cannot be adjusted.
   
 Since 0.45a the gravity of the quad works independently to everything else, so users should feel free to change the gravity to their liking and nothing else will be adversely affected. 
 
 Finally, in the top middle, the current mode is shown, you can toggle this between Acro (the default) and Angle mode by pressing the M key.  Angle mode has been implemented for beginners to try out LOS flying easier.  It will only allow the quad to pitch or roll to a maximum of 20 degrees, and self-level if the sticks are released.  It's not recommended for FPV flying, instead use the beginner & low power presets.
+
+# To Crosshair or not to Crosshair
+Some pilots are extremely attached to having a crosshair in the middle of the screen to help line things up.  Others are vehemently against the idea.  Since 0.48b you have the option of toggling it on/off by pressing 'N'.  If you are having trouble lining things up, then give it a try (personally I'm one of the ones that really hates the idea of it being onscreen)
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/048-crosshair.jpg]] 
 
 # Stick overlays - showing your inputs
 If you want to see what your sticks are doing on-screen.  Particularly useful if you want to make a tutorial video where you show what to do with the sticks, use the D key to toggle the stick overlay on/off.
