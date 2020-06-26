@@ -48,6 +48,12 @@ Even with the trails on and making the quads look bigger, it's still a very larg
 
 The radar screen shows the map of the play area with coloured circles overlayed to represent each of the players in the game.  It also shows who these players are above the radar.
 
+# Seeing what other players see
+
+New in 0.48b is the option to cycle through the cameras of the other players to see what they see.  The remote players FOV, camera angle, whether they are hiding their props from view or not, and whether they are displaying the crosshair are all shown.  In addition, while observing the other players screen, you can press V to see exactly what lens they are using and press RETURN to take a look at their rates and other data.  Any changes they make will be reflected in your remote view in real-time.
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/048-view-other-player.jpg]]
+
 Right now, without the scenarios menu, you can't spawn cars or planes to chase, but aside from chasing each other around, the ball is a networked object and with a bunch of friends can present hours of entertainment just knocking it around.  In future updates, actual games involving the ball will be available.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-football.jpg]]
