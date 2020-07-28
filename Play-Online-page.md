@@ -1,6 +1,6 @@
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-playingonline.jpg]]
 
-New in 0.47b is the ability to play online with other people.  To start, click on the Play Online button from the Pause Menu.  This will bring you to the Online Play Menu where you can enter your name and join the lobby.
+Added in 0.47b is the ability to play online with other people - whilst 0.49b add's the ability to fly a plane in the sim, the online multiplayer currently just supports quads - but planes will be supported in upcoming versions.  To start, click on the Play Online button from the Pause Menu.  This will bring you to the Online Play Menu where you can enter your name and join the lobby.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-entername.jpg]]
 
