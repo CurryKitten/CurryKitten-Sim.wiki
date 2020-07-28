@@ -45,6 +45,8 @@ When you are asked to move a stick, for example for "Pitch" move the stick you w
 
 New in 0.46b is the ability to map switches to the Flip and Reset commands.  You'll be prompted to flick a switch for each command during the remapping.  This does need to be an axis control, rather than a button (on a Taranis channels 1-8 represent axis controlls, and in channels about 8 everything is a button!)
 
+New in 0.49b is the ability to fly a plane.  In order to support typical RC controls, the ability to use a pan/tilt camera attachment is available.  During the remap controls you'll be prompted for a pan and tilt control.  Typically, radios with slider controls, or potentiometers work best.
+
 ## - Reversing a control
 Once again, radios are odd things, and the mapping of the stick inputs and the direction they go in once connected to a computer are seemingly quite random.  It's very simple to reverse controls of any of the stick inputs in the sim.
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-reverse%20axis.jpg]]
