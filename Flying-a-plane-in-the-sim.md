@@ -1,4 +1,4 @@
-New in 0.49b the ability to swap between flying a quad and a plane was added.  In its first iteration, the options are more limited than the quad, but the intention is to expand the capabilities of the model - along with the users ability to tune the plane to their own liking.
+New in 0.49b the ability to swap between flying a quad and a plane was added via the [[Scenarios menu|Scenarios Selection Page]].  In its first iteration, the options are more limited than the quad, but the intention is to expand the capabilities of the model - along with the users ability to tune the plane to their own liking.
 
 The plane works on the same controls as the quad, and takes the same joystick mapping and calibration.  The labels on the radio screen would be slightly different, of course, where yaw would become rudder, pitch is elevator and roll is aileron.
 
