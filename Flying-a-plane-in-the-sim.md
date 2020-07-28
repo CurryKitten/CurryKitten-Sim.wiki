@@ -1,0 +1,1 @@
+New in 0.49b the ability to swap between flying a quad and a plane was added
