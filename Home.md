@@ -1,7 +1,7 @@
-# Welcome to the CurryKitten FPV Sim wiki updated for 0.48b release
+# Welcome to the CurryKitten FPV Sim wiki updated for 0.49b release
 
 # What is this ?
-The CurryKitten FPV Sim is a game/simulation for flying FPV racing-style quadcopters (and eventually planes).  It's completely free and is designed to run well on as many systems as possible, including lower spec machines - so everybody gets to try out FPV flying.
+The CurryKitten FPV Sim is a game/simulation for flying FPV racing-style quadcopters and planes.  It's completely free and is designed to run well on as many systems as possible, including lower spec machines - so everybody gets to try out FPV flying.
 
 This Sim runs on Windows, MacOS & Linux.  Mac is 64-bit only. There are 32 & 64 bit versions for Windows and Linux
 
@@ -29,7 +29,8 @@ After a brief opening sequence, the game, by default starts in the main (Pause) 
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-pausemenu.jpg]]
 
-We're now in the main sim screen,  there aren't many details to see.   You'll just see the version of the sim in the top left corner.
+We're now in the main sim screen,  there aren't many details to see.   You'll just see the version of the sim in the top left corner.  You start the sim in a quad, but can swap to flying a plane via the [[Scenarios menu|Scenarios Selection Page]]
+
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Start-screen.jpg]]
 
@@ -87,9 +88,9 @@ You access the flight assist page by pressed A on the main screen which will bri
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Flight%20Assist.jpg]]
 
 # The Scenarios Page
-You access the Scenarios page by pressing the SPACE key from the main screen, the two scenarios that have been implemented so far are cars, or a plane to chase.  Find details about this page by [[Clicking here|Scenarios Selection Page]]
+You access the Scenarios page by pressing the SPACE key from the main screen, the two scenarios that have been implemented so far are cars, or a plane to chase.  You can also swap between flying a quad or a plane.  Find details about this page by [[Clicking here|Scenarios Selection Page]]
 
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/045-Sceanriespage.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/049-Updated-scenario.jpg]]
 
 # The Pause Menu
 
