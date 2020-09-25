@@ -28,13 +28,15 @@ Similarly, if you are creating your own room and want to enforce rules about wha
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/050-room-choice.jpg]]
 
-Should you choose a Quad as your model, but join a room that's "Planes only" your choice will be overridden and you will join as a plane.  As a participant of the room, but not the room owner, you won't be able to start the game yourself, but instead, have to wait for the room owner to do so.  If you want to be the room owner, simply create your own room.  You can enter a room name, use the drop-down to select 2, 3, or 4 players along with the rules you want to enforce and click on Create Room.  If you want to be really lazy, you can ignore the room name completely and we'll make up a random name for you.  As the owner of the room you decide when you start the game.
+Should you choose a Quad as your model, but join a room that's "Planes only" your choice will be overridden and you will join as a plane.  As a participant of the room, but not the room owner, you won't be able to start the game yourself, but instead, have to wait for the room owner to do so.  
 
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/050-other-room.jpg]]
+
+If you want to be the room owner, simply create your own room.  You can enter a room name, use the drop-down to select 2, 3, or 4 players along with the rules you want to enforce and click on Create Room.  If you want to be really lazy, you can ignore the room name completely and we'll make up a random name for you.  As the owner of the room you decide when you start the game.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/050-own-room.jpg]]
 
 In a room with the rules of "Any Model", you can change your model at any time up until the game is started.  Should you want to change your model after the game has started, you'll need to leave the room, change your model and then rejoin.
-
 
 When you join the game online, depending on your player number, you will be allocated one of 4 colours.  Quads are given a corresponding landing pad - this is to help distinguish who is who (and stop you all spawning on top of one another on a single landing pad)
 
