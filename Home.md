@@ -1,4 +1,4 @@
-# Welcome to the CurryKitten FPV Sim wiki updated for 0.50b release
+# Welcome to the CurryKitten FPV Sim wiki updated for 0.51b release
 
 # What is this ?
 The CurryKitten FPV Sim is a game/simulation for flying FPV racing-style quadcopters and planes.  It's completely free and is designed to run well on as many systems as possible, including lower spec machines - so everybody gets to try out FPV flying.
