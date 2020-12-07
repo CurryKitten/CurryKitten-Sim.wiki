@@ -35,7 +35,7 @@ The sim defaults to using mode 2 in flight, but will support modes 1-4.  To chan
 
 ## - Calibrate Sticks
 If any part of your control input doesn't work when you connect your radio, the "Calibrate Sticks" option should be your first port of call.  When you click on it, the Sim will ask you to perform 2 basic procedures.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-calibration-all.jpg]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-calibration-all.jpg]]
 Firstly you will be asked to centre all your sticks.  You have 5 seconds to do this - when the timer hits 0, it takes the position the sticks are in as the centre point.  After the setting the centre point, you'll be prompted to "Move all sticks around" - this time with a 10 second timer.  
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-calibration-all2.jpg]]
 What you are being asked to do is move all your sticks to their full extents and any switches you want to use back and forth.  The easiest way of doing this is to move both sticks in full circles a few times and click your switches on and off.  When the timer reaches zero, your sticks should be calibrated.  However, this won't fix the mapping of your physical sticks to the virtual sticks on-screen.  For this, use the "Remap Controls" option.
