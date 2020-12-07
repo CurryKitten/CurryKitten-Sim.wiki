@@ -1,4 +1,4 @@
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-radio%20screen.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-radiosetup.jpg]]
 
 The Radio / Joystick setup page is where you can setup your radio, or joystick, make sure it's working and remap the controls to suit the mode you like to fly in.
 
@@ -35,12 +35,14 @@ The sim defaults to using mode 2 in flight, but will support modes 1-4.  To chan
 
 ## - Calibrate Sticks
 If any part of your control input doesn't work when you connect your radio, the "Calibrate Sticks" option should be your first port of call.  When you click on it, the Sim will ask you to perform 2 basic procedures.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Calibration%20screen.jpg]]
-Firstly you will be asked to centre all your sticks.  You have 5 seconds to do this - when the timer hits 0, it takes the position the sticks are in as the centre point.  After the setting the centre point, you'll be prompted to "Move all sticks around" - this time with a 10 second timer.  What you are being asked to do is move all your sticks to their full extents and any switches you want to use back and forth.  The easiest way of doing this is to move both sticks in full circles a few times and click your switches on and off.  When the timer reaches zero, your sticks should be calibrated.  However, this won't fix the mapping of your physical sticks to the virtual sticks on-screen.  For this, use the "Remap Controls" option.
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-calibration-all.jpg]
+Firstly you will be asked to centre all your sticks.  You have 5 seconds to do this - when the timer hits 0, it takes the position the sticks are in as the centre point.  After the setting the centre point, you'll be prompted to "Move all sticks around" - this time with a 10 second timer.  
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-calibration-all2.jpg]]
+What you are being asked to do is move all your sticks to their full extents and any switches you want to use back and forth.  The easiest way of doing this is to move both sticks in full circles a few times and click your switches on and off.  When the timer reaches zero, your sticks should be calibrated.  However, this won't fix the mapping of your physical sticks to the virtual sticks on-screen.  For this, use the "Remap Controls" option.
 
 ## - Remap Controls
 This is the option to use (after going through the calibration) if your sticks don't match what the on-screen sticks are doing, or any controls appear to be missing.  Once you click on the "Remap Controls" button it will start to prompt you to move your sticks for each control.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Controller%20remap.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-remap.jpg]]
 When you are asked to move a stick, for example for "Pitch" move the stick you wish to use for your pitch input all the way forward.  In the case of a mode 2 radio, you'd move your right stick.  You are given 5 seconds to move the desired stick, and once the stick's movement is detected you'll see a "Control Reassigned" message, and the Sim will prompt for the next control input.  This should have all your physical sticks assigned to the correct on-screen sticks, but if the controls are responding in the opposite direction to what you expect, then you can reverse them in the Sim.  If for any reason, your stick wasn't detected when you attempted to remap, then you should take a look at the Radio Debug screen to help determine what might be wrong.
 
 New in 0.46b is the ability to map switches to the Flip and Reset commands.  You'll be prompted to flick a switch for each command during the remapping.  This does need to be an axis control, rather than a button (on a Taranis channels 1-8 represent axis controlls, and in channels about 8 everything is a button!)
@@ -49,12 +51,12 @@ New in 0.49b is the ability to fly a plane.  In order to support typical RC cont
 
 ## - Reversing a control
 Once again, radios are odd things, and the mapping of the stick inputs and the direction they go in once connected to a computer are seemingly quite random.  It's very simple to reverse controls of any of the stick inputs in the sim.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-reverse%20axis.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-reverse-throttle.jpg]]
 Just click on the text of the input you want to reverse.  In the above screen, we've reversed the throttle control by clicking on "Throttle".  This now shows as "Throttle (R)" where the "(R)" indicates it's reversed.  To un-reverse the Throttle input, we can just click on it again.
 
 ## - Deadzone adjustment
 New to 0.47b is the ability to adjust the DeadZone of your controller
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/047-deadzone.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-radiosetup.jpg]]
 
 The DeadZone is the percentage amount of movement from the stick centre that is treated as zero movement, or still centred.  It's pretty important in the case of gamepads like Xbox and Playstation as the sticks on these controllers are pretty loose and there's a lot of play in them.  A proper RC radio is much more accurate thought and the default DeadZone of 10% is often too much for them.  A lower DeadZone will make your sticks feel more responsive.
 
