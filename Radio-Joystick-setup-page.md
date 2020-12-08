@@ -82,16 +82,16 @@ Simply select the radio you are using.  You may need to calibrate, and remap the
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-advanced-setup.jpg]]
 New in 0.51b is the Advanced Setup option, which replaces the similar, but much more limited Radio Debug screen.  The advanced setup menu was designed to make it easier to setup functions on axis, switches, or buttons.  Or remap and calibrate individual controls.
 
-The main screen shows you a representation of how your controller is setup.  Moving any of the controls should cause silders to move or, in the case of buttons, a tick to appear in the check box.  Allowing you to easily work out which control maps to what.  The idea of this screen was to have the exact number of axis and buttons that the controller supports, but this has been limited (currently) because of the number of unknown varients of controllers.  SO Joysticks or radios that are "known" to the system, such as most game controllers or Taranis-style radios will show the correct numbers of axis/buttons, but in the case of unknown controllers, the sim will show 32 of each - but it should be pretty easy to see which are active, simply by moving your controls around and seeing which ones respond.
+The main screen shows you a representation of how your controller is setup.  Moving any of the controls should cause silders to move or, in the case of buttons, a tick to appear in the check box.  Allowing you to easily work out which control maps to what.  The idea of this screen was to have the exact number of axis and buttons that the controller supports, but this has been limited (currently) because of the number of unknown varients of controllers.  So Joysticks or radios that are "known" to the system, such as most game controllers or Taranis-style radios will show the correct numbers of axis/buttons, but in the case of unknown controllers, the sim will show 32 of each - but it should be pretty easy to see which are active, simply by moving your controls around and seeing which ones respond.
 
 ## - Buttons Vs Axis
-It would seem pretty simple to define what a button or an axis is - and in the case of a game controller it is.  Axis are the sticks or analog triggers, while the buttons are.... well, the buttons.  On radios though, it's a bit weirder.  In the case of a Taranis-tyle radio an axis is anything that's assigned to RC channels 1-8, whilst channels 9-32 are defined as buttons.  This means that a switch on channel 8 is an axis, but the same switch on channel 9 is a button.  It's a bit weird, that's the way OpenTX did it.  Of course, in the many varients of USB dongles and others anything could be true!
+It would seem pretty simple to define what a button or an axis is - and in the case of a game controller it is.  Axis are the sticks or analog triggers, while the buttons are.... well, the buttons.  On radios though, it's a bit weirder.  In the case of Taranis-style radios an axis is anything that's assigned to RC channels 1-8, whilst channels 9-32 are defined as buttons.  This means that a switch on channel 8 is an axis, but the same switch on channel 9 is a button.  It's a bit weird, that's the way OpenTX did it.  Of course, in the many varients of USB dongles and others anything could be true!
 
 ## - Assigning Functions to controls
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-advanced-dropdown.jpg]]
 Assigning a control to a function is very simple.  Use the dropdown menu to assign a function to the control you'd like.  If you had already used the remap controls from the regular Radio Setup page then you'll probably have Roll/Pitch/Throttle/Yaw setup.  The other functions you can assign to an axis are -
 
-* Unassigned - This removes the function mapping from the control intput
+* Unassigned - This removes the function mapping from the control input
 * Reset - Using reset will place your Quad/Plane back to it's original starting position on the ground
 * Flip - If you have crashed upside down, use Flip to flip yourself back the right way up, whilst keeping your position on the map
 * Cam Pan - (Plane only) use this control to pan the FPV camera left and right
@@ -102,10 +102,8 @@ Assigning a control to a function is very simple.  Use the dropdown menu to assi
 * Ext Cam - Toggle between FPV view and an exterior chase camera
 * LOS/FPV - Toggle between FPV and line of sight mode
 
-The camera options (Cam Pan/Cam Tilt/Cam Angle) are designed to be used with a slider of potentiometer knob for the best result.  As such they are not available to remap to a button control.  All the other functions (aside from the main stick inputs) are though.
-
+The camera options (Cam Pan/Cam Tilt/Cam Angle) are designed to be used with a slider or potentiometer knob for the best result.  As such they are not available to remap to a button control.  All the other functions (aside from the main stick inputs) are though.
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-advanced-button-dd.jpg]]
-
 One thing to note is that you cannot assign the same function to multiple axis or multiple button controls.  If you map a control to an axis where it's assigned to an existing axis already, the existing mapping will be removed.  You can, should you wish, assign the same control to an axis and a button.
 
 ## - Reversing controls
@@ -114,16 +112,10 @@ Axis controls can be reversed by simply clicking in the "Rev" box.  Any controls
 
 ## - Individual Calibration
 By observing the movement of the on-screen sliders, you should easily be able to tell if any of your controls need calibrating.  Typically you might find that the slider doesn't move the full extents of the slider.  If this is the case, simply click on the Calibrate button.
-
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-individual-cali.jpg]]
-
 From this pop-up screen, you can observe your axis movement once again, start the calibration, or close the window without calibrating.  There's also an option to specify that that axis has no centre point.  This is for axis that don't have a set centre point.  Examples are a 2-way switch on a radio, or an analog trigger on a game controller.  If you want to calibrate one of these, tick the box first.
-
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-individual-cal2.jpg]]
-
 Starting the calibration will first prompt to centre your stick/switch (unless you've ticked the "axis has no centre point" box) after which it will prompt you to move this control to and from it's min/max position.  The Centre/Min/Max point numbers are included here just as reassurance that the movement is being recognised.  (Internally an axis position goes from -1 to +1 but with many more decimal places that is show here)
-
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-individual-cali3.jpg]]
-
 After the calibration is complete, the pop up window will tell you so and return you to the initial calibration pop-up where you can close the window or redo the calibration if necessary.
 
