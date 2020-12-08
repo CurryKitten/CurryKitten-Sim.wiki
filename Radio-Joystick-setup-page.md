@@ -45,14 +45,12 @@ This is the option to use (after going through the calibration) if your sticks d
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-remap.jpg]]
 When you are asked to move a stick, for example for "Pitch" move the stick you wish to use for your pitch input all the way forward.  In the case of a mode 2 radio, you'd move your right stick.  You are given 5 seconds to move the desired stick, and once the stick's movement is detected you'll see a "Control Reassigned" message, and the Sim will prompt for the next control input.  This should have all your physical sticks assigned to the correct on-screen sticks, but if the controls are responding in the opposite direction to what you expect, then you can reverse them in the Sim.  If for any reason, your stick wasn't detected when you attempted to remap, then you should take a look at the Radio Debug screen to help determine what might be wrong.
 
-New in 0.46b is the ability to map switches to the Flip and Reset commands.  You'll be prompted to flick a switch for each command during the remapping.  This does need to be an axis control, rather than a button (on a Taranis channels 1-8 represent axis controlls, and in channels about 8 everything is a button!)
-
-New in 0.49b is the ability to fly a plane.  In order to support typical RC controls, the ability to use a pan/tilt camera attachment is available.  During the remap controls you'll be prompted for a pan and tilt control.  Typically, radios with slider controls, or potentiometers work best.
+The Ramap controls option is intended for a first time setup in order to get the basic sticks working.  Be aware that using this option will remove any previous mapping you have setup, so if you just want to remap another control use the Advanced Setup (described later in this page)
 
 ## - Reversing a control
 Once again, radios are odd things, and the mapping of the stick inputs and the direction they go in once connected to a computer are seemingly quite random.  It's very simple to reverse controls of any of the stick inputs in the sim.
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-reverse-throttle.jpg]]
-Just click on the text of the input you want to reverse.  In the above screen, we've reversed the throttle control by clicking on "Throttle".  This now shows as "Throttle (R)" where the "(R)" indicates it's reversed.  To un-reverse the Throttle input, we can just click on it again.
+Just click on the text of the input you want to reverse.  In the above screen, we've reversed the throttle control by clicking on "Throttle".  This now shows as "Throttle (R)" where the "(R)" indicates it's reversed.  To un-reverse the Throttle input, we can just click on it again.  Reversing an axis is also available via the Advanced Setup option - either can be used.
 
 ## - Deadzone adjustment
 New to 0.47b is the ability to adjust the DeadZone of your controller
@@ -62,16 +60,9 @@ The DeadZone is the percentage amount of movement from the stick centre that is 
 
 The way to work out if your DeadZone is low enough is to put it to zero and start flying.  Put the quad in forward flight with the throttle on a let go of the sticks.  The quad shouldn't drift to one side or another.  If it does, try raising the DeadZone a few % and try again.
 
-## - Debugging with the "Show Radio Debug" option
-If something isn't working as it should do, the "Show Radio Debug" option is there to help you visualise exactly what all your sticks, switches, and other RC channels are doing... or at least appear to be from the point of view of the sim.  If you click on it, you'll see the following screen -
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/0.46b-radiodebug.jpg]]
-This screen shows you the state of the first 8 axis, and the first 8 buttons.  You are probably wondering about why buttons are mentioned, as most radios will either have sticks and 2 or 3 position switches, but no buttons.  This is simply how a radio is represented to a host computer.  For example, a FrSky Taranis when acting as a USB joystick has 8 axis, and 24 buttons - which correspond to the RC channels.  In other words, if you were to allocate your throttle to channel 10 on your radio, then it would appear only as a button on the sim and not be of much use.
-
-The debug screen also shows the current state of what controls are allocated against which axis.  Obviously, if you see your stick movements against an axis which doesn't have a control against it, then you'll need to remap your controls.  In order to remap a control, the stick must move to at least 70% of the axis, hence the need to calibrate **BEFORE** using the "Remap controler" option
-
 # Setting up a Game Controller
 Game controllers are fully supported by the Sim, and are a great way of having a (virtual) go at FPV before investing in a proper RC radio.  The only issue with using a typical game controller are with the sticks themselves.  A typical RC radio has longer sticks with much more travel in them than a gamepad.  This allows the user much more finesse and better, more accurate control.  Also with a radio the throttle stick (the default is the left stick Y-axis) doesn't spring back to the centre - which again allows more accurate control.  In order to make this more accessible to player with gamepads, we've added the "Stick Type" option.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Gamepad%20mode.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-gamepad-option.jpg]]
 I felt that the sprung throttle was the biggest issue when using a gamepad, so I've added an extra stick type (if you click on the word next to "STICK TYPE" it will toggle between Radio and Gamepad)
 
 Using the stick type of radio will treat your joypad as a traditional radio.  While you are welcome to try this out, I've found that using the stick type of "Gamepad" much easier.   If you fly using the mode Gamepad, then this will treat the centre of the throttle stick as the zero point (or no throttle), so if you relax your stick then you'll always be coming off the throttle.  In my testing it felt easier to push the stick up when you wanted more power than it was to have to pull it below the sprung centre when you wanted to descend.
@@ -82,9 +73,57 @@ Whilst gamepads are supported, and due to their popularity are well known to the
  
 # Coping with having Multiple joystick detected
 Whilst it might seem odd to have multiple joysticks connected to a PC (the days of multiple friends huddled around a single computer each with a joystick in hand seems long gone) sometimes other devices are detected as joysticks by the host operating system (mainly windows) in which case you'll want to make sure that your stick is selected by the sim.  If multiple joysticks are detected, you'll see the text "(Alternate joystick detected)" under the name of the current joystick.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Radio%20Alternate%20stick.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-alternative-joy.jpg]]
 If the name of the joystick/radio is the one listed, then there's no need for any further action, but if your joystick doesn't seem to be the current one, click on the "(Alternate Joystick Detected)" text, and you'll be presented with a drop -down list of the joysticks that are detected on your PC.
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/043-Radio%20choose%20alternate%20stick.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-choose-alternate.jpg]]
 Simply select the radio you are using.  You may need to calibrate, and remap the controls of this joystick, but once selected from the drop-down list it will be saved as your preferred joystick and so will be automatically selected in subsequent sessions.
 
+# Using the Advanced Setup options
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-advanced-setup.jpg]]
+New in 0.51b is the Advanced Setup option, which replaces the similar, but much more limited Radio Debug screen.  The advanced setup menu was designed to make it easier to setup functions on axis, switches, or buttons.  Or remap and calibrate individual controls.
+
+The main screen shows you a representation of how your controller is setup.  Moving any of the controls should cause silders to move or, in the case of buttons, a tick to appear in the check box.  Allowing you to easily work out which control maps to what.  The idea of this screen was to have the exact number of axis and buttons that the controller supports, but this has been limited (currently) because of the number of unknown varients of controllers.  SO Joysticks or radios that are "known" to the system, such as most game controllers or Taranis-style radios will show the correct numbers of axis/buttons, but in the case of unknown controllers, the sim will show 32 of each - but it should be pretty easy to see which are active, simply by moving your controls around and seeing which ones respond.
+
+## - Buttons Vs Axis
+It would seem pretty simple to define what a button or an axis is - and in the case of a game controller it is.  Axis are the sticks or analog triggers, while the buttons are.... well, the buttons.  On radios though, it's a bit weirder.  In the case of a Taranis-tyle radio an axis is anything that's assigned to RC channels 1-8, whilst channels 9-32 are defined as buttons.  This means that a switch on channel 8 is an axis, but the same switch on channel 9 is a button.  It's a bit weird, that's the way OpenTX did it.  Of course, in the many varients of USB dongles and others anything could be true!
+
+## - Assigning Functions to controls
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-advanced-dropdown.jpg]]
+Assigning a control to a function is very simple.  Use the dropdown menu to assign a function to the control you'd like.  If you had already used the remap controls from the regular Radio Setup page then you'll probably have Roll/Pitch/Throttle/Yaw setup.  The other functions you can assign to an axis are -
+
+* Unassigned - This removes the function mapping from the control intput
+* Reset - Using reset will place your Quad/Plane back to it's original starting position on the ground
+* Flip - If you have crashed upside down, use Flip to flip yourself back the right way up, whilst keeping your position on the map
+* Cam Pan - (Plane only) use this control to pan the FPV camera left and right
+* Cam Tilt - (Plane only) use this control to tilt the FPV camera up and down
+* Cam Angle - (Quad only) use the control to tile the FPV camera up in a range of 0 to 70 degrees
+* FOV - Cycle through the field of view settings in the FPV camera
+* Flt Mode - (Quad only) Toggle between Acro and Angle mode
+* Ext Cam - Toggle between FPV view and an exterior chase camera
+* LOS/FPV - Toggle between FPV and line of sight mode
+
+The camera options (Cam Pan/Cam Tilt/Cam Angle) are designed to be used with a slider of potentiometer knob for the best result.  As such they are not available to remap to a button control.  All the other functions (aside from the main stick inputs) are though.
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-advanced-button-dd.jpg]]
+
+One thing to note is that you cannot assign the same function to multiple axis or multiple button controls.  If you map a control to an axis where it's assigned to an existing axis already, the existing mapping will be removed.  You can, should you wish, assign the same control to an axis and a button.
+
+## - Reversing controls
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-advanced-reversing.jpg]]
+Axis controls can be reversed by simply clicking in the "Rev" box.  Any controls already reversed in the Radio setup screen will also show here.  The tick box only shows when an axis has been mapped to a function.
+
+## - Individual Calibration
+By observing the movement of the on-screen sliders, you should easily be able to tell if any of your controls need calibrating.  Typically you might find that the slider doesn't move the full extents of the slider.  If this is the case, simply click on the Calibrate button.
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-individual-cali.jpg]]
+
+From this pop-up screen, you can observe your axis movement once again, start the calibration, or close the window without calibrating.  There's also an option to specify that that axis has no centre point.  This is for axis that don't have a set centre point.  Examples are a 2-way switch on a radio, or an analog trigger on a game controller.  If you want to calibrate one of these, tick the box first.
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-individual-cal2.jpg]]
+
+Starting the calibration will first prompt to centre your stick/switch (unless you've ticked the "axis has no centre point" box) after which it will prompt you to move this control to and from it's min/max position.  The Centre/Min/Max point numbers are included here just as reassurance that the movement is being recognised.  (Internally an axis position goes from -1 to +1 but with many more decimal places that is show here)
+
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/051-individual-cali3.jpg]]
+
+After the calibration is complete, the pop up window will tell you so and return you to the initial calibration pop-up where you can close the window or redo the calibration if necessary.
 
