@@ -1,4 +1,4 @@
-# Welcome to the CurryKitten FPV Sim wiki updated for 0.51b release
+# Welcome to the CurryKitten FPV Sim wiki updated for 0.52b release
 
 # What is this ?
 The CurryKitten FPV Sim is a game/simulation for flying FPV racing-style quadcopters and planes.  It's completely free and is designed to run well on as many systems as possible, including lower spec machines - so everybody gets to try out FPV flying.
@@ -65,7 +65,7 @@ If you want to see what your sticks are doing on-screen.  Particularly useful if
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Stick-overlay.jpg]]
 
 # Line of Sight flying
-You can toggle between FPV and LOS flying by pressing the L key.  LOS mode will place you virtual self just behind the landing mat the quad will normally take off from.
+You can toggle between FPV and LOS flying by pressing the L key.  LOS mode will place your virtual self just behind the landing mat the quad will normally take off from.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Los-landing.jpg]]
 
@@ -88,7 +88,7 @@ You access the flight assist page by pressed A on the main screen which will bri
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Flight%20Assist.jpg]]
 
 # The Scenarios Page
-You access the Scenarios page by pressing the SPACE key from the main screen, the two scenarios that have been implemented so far are cars, or a plane to chase.  You can also swap between flying a quad or a plane.  Find details about this page by [[Clicking here|Scenarios Selection Page]]
+You access the Scenarios page by pressing the SPACE key from the main screen, the two scenarios that have been implemented so far are cars, or a plane to chase.  You can also swap between flying a quad or a plane.  As an experimental feature in 0.52b, you can also drive as a car.  Find details about this page by [[Clicking here|Scenarios Selection Page]]
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/049-Updated-scenario.jpg]]
 
