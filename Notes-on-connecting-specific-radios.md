@@ -8,6 +8,8 @@ It's only been seen so far when connecting up the TBS Tango 2 radio, where the r
 # Windows does see the radio as a joystick (USB Driver was automatically updated to use "Better_USB_HS")
 Windows sneaked out a libusb driver update that quietly broke the joystick functionality of FrSky and Jumper radios.  So if you've got absolutely no response at all (especially if you used to) check out this excellent video from Painless360 who shows exactly what the issue looks like, and how to resolve it https://www.youtube.com/watch?v=IN0Jbih797Y
 
+**Note:** In OpenTX 2.3.11, OpenTX managed to get a unique USB identifier, so in 2.3.11 and versions beyond it means that the Better_USB_HS driver should not get installed by Windows.
+
 # FrSky Taranis
 Generally speaking, the Taranis series of radios should just plug in via USB and work.  There are a few interesting caveats that I noticed that should be taken into account.
 
