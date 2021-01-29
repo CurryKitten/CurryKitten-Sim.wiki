@@ -18,11 +18,11 @@ The plane speed can be set from the same drop-down menu as the cars, with the un
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/045-plane-trails.jpg]]
 
-If you want to fly a plane instead of a quad, click on the "RC MODEL" text in the top right corner and this will toggle between using a quad as your RC model and a plane.
+If you want to fly a plane instead of a quad, or drive a car click on the "RC MODEL" text in the top right corner and this will cycle between using a quad/plane/car as your RC model.
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/049-Plane-scenario.jpg]]
 
-When using a plane, the other chase modes for the cars and planes are still available as before... along with "Fun/FreeFly".  For more information about flying the plane, please check out the [[Flying a plane in the Sim page |Flying a plane in the sim]]
+When using the plane or car, the other chase modes for the cars and planes are still available as before... along with "Fun/FreeFly".  For more information about flying the plane or driving as the car please check out the [[Flying a plane in the Sim page |Flying a plane in the sim]] and [[Driving a car in the Sim page |Driving a car in the sim]]
 
 
 
