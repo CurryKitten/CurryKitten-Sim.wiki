@@ -6,11 +6,11 @@ Listed here are the separate RC rate, Super Rate, and RC Expo for each of the Ro
 
 You can broadly think of the rates like this:
 
-RC Rate is the amount of input your stick produces.  1.0 is a 1 to 1 ratio with the physical controller, while 0.5 would give half the input and 2.0 would double it.  A beginner would look to make this smaller to make their inputs less intense.
+**RC Rate** is the amount of input your stick produces.  1.0 is a 1 to 1 ratio with the physical controller, while 0.5 would give half the input and 2.0 would double it.  A beginner would look to make this smaller to make their inputs less intense.
 
-RC Expo is a way of maxing the centre of the stick less sensitive.  An RC Expo of 0 would give a straight linear line, but as the Expo is increased the middle of the line flattens which give more control when you are around the centre of the stick.
+**RC Expo** is a way of maxing the centre of the stick less sensitive.  An RC Expo of 0 would give a straight linear line, but as the Expo is increased the middle of the line flattens which give more control when you are around the centre of the stick.
 
-Super Rate is a term from BetaFlight.  I've left this to describe less on purpose as it effectively combines the RC Rate and RC Expo to both increase the overall degrees per second rate, and the expo curve.  You could just alter the Super Rate value and have most of your setup done.
+**Super Rate** is a term from BetaFlight.  I've left this to describe less on purpose as it effectively combines the RC Rate and RC Expo to both increase the overall degrees per second rate, and the expo curve.  You could just alter the Super Rate value and have most of your setup done.
 
 There is help to visualise these rates - as you move your sticks for the 3 axis, you will see the appropriately coloured dot move to show where you are in the curve.  The image of the quad will also rotate on the axis at the rate you have set.  This makes things very easy to get a feel for how the quad will react to your stick movements before you return to the sim to try them out.
 
