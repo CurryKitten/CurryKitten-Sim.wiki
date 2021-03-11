@@ -29,7 +29,7 @@ After a brief opening sequence, the game, by default starts in the main (Pause) 
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/053-pause-menu.jpg]]
 
-We're now in the main sim screen,  there aren't many details to see.   You'll just see the version of the sim in the top left corner.  You start the sim in a quad, but can swap to flying a plane via the [[Scenarios menu|Scenarios Selection Page]]
+We're now in the main sim screen,  there aren't many details to see.   You'll just see the version of the sim in the top left corner.  You start the sim in a quad, but can swap to flying a plane, or driving a car via the [[Scenarios menu|Scenarios Selection Page]]
 
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/044-Start-screen.jpg]]
