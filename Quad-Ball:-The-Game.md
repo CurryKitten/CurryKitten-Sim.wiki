@@ -6,3 +6,7 @@ You can start Quad-Ball by clicking on the Quad-Ball icon on the pause screen, t
 
 [[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/053-quad-ball.jpg]]
 
+The options here are pretty self-explanatory - and in fact much of the documentation is available in-game using the "How to play" option.  This describes the game itself, gives some hints and tips and the full list of keys available.
+
+You can view your record times which list your best time for each level as well as an overall time.  The overall time though, is based on the best complete playthrough of all 10 levels and isn't simply each of your best times added together.  If you are playing the Steam-based version of the sim, your times are automatically uploaded to an online leaderboard.  In future updates, this will be available in-game, but for now the records can be seen here https://steamcommunity.com/stats/1331330/leaderboards/6235874
+
