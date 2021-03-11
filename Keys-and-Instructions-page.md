@@ -1,4 +1,4 @@
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/052b-keys.jpg]]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/053-keys-instructions.jpg]]
 As you might expect, this page gives describes all the keyboard controls.  They are roughly split into quad flight controller adjustments and then game/quad controls.
 
 Since 0.47b, this page is split between offline and online keys as there are keys specific to each mode.
