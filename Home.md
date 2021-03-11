@@ -104,6 +104,7 @@ You can find more details about each of these options by looking at the page for
 ### [[Keys & Instructions|Keys and Instructions page]]
 ### [[About & Support|About and Support page]]
 ### [[Online Play|Play Online page]]
+### [[Quad-Ball|Quad-Ball:-The-Game]]
  
 
 
