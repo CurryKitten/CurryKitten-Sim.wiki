@@ -27,7 +27,7 @@ The distribution consists of a zip file containing a directory and an executable
 
 After a brief opening sequence, the game, by default starts in the main (Pause) menu.  From here you can setup your radio or change the configuration of the sim, but if you are ready to fly - just hit escape, or click on "Start Sim" 
 
-[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/053-pause-menu.jpg]
+[[https://github.com/CurryKitten/CurryKitten-Sim/blob/master/Wiki/053-pause-menu.jpg]]
 
 We're now in the main sim screen,  there aren't many details to see.   You'll just see the version of the sim in the top left corner.  You start the sim in a quad, but can swap to flying a plane via the [[Scenarios menu|Scenarios Selection Page]]
 
